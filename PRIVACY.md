@@ -1,6 +1,6 @@
 # Privacy policy
 
-For Hourly Steps, shown as Steps on Apple Watch. Last updated 27 December 2026.
+For Hourly Steps, shown as Steps on Apple Watch. Last updated 28 December 2026.
 
 **Steps doesn't collect any data. Your step data stays on your devices, and the developer can't see it.** Test versions installed through TestFlight share some information with the developer, described below.
 
@@ -8,15 +8,15 @@ For Hourly Steps, shown as Steps on Apple Watch. Last updated 27 December 2026.
 
 With your permission, Steps reads the step count from your watch's motion sensors. It uses it to:
 
-- show how many steps you've walked this hour, and which hours you've completed today
-- cancel an hour's notification once you've reached your target
+- show how many steps you've walked this hour and today, and which hours you've completed today
+- cancel an hour's notification once you've reached your target, and tell you when you reach your hourly or daily target
 
 It doesn't use Apple Health, your location, your contacts or anything else about you.
 
 ## What it keeps on your watch
 
-- your settings: your step target, your active hours, and whether you've paused notifications today
-- your latest step count
+- your settings: your hourly and daily targets, your active hours, and whether you've paused notifications today
+- your latest step counts for the hour and the day, and whether you've been told you reached today's target
 - a log, for up to seven days, of when the app checked your steps, how many there were, and which notifications were due
 
 Steps has no accounts, ads, analytics or tracking. It doesn't connect to the internet or share data with anyone.
